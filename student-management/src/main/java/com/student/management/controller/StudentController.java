@@ -34,7 +34,7 @@ public class StudentController {
         return studentService.addStudent(student);
     }
 
-    // PUT
+
     @PutMapping("/{id}")
     public String updateStudent(
             @PathVariable int id,
