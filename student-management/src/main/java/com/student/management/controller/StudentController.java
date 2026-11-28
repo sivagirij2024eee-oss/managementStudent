@@ -43,7 +43,6 @@ public class StudentController {
         return studentService.updateStudent(id, student);
     }
 
-    // DELETE
     @DeleteMapping("/{id}")
     public String deleteStudent(@PathVariable int id) {
 
